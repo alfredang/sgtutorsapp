@@ -35,6 +35,7 @@ struct EnquiryView: View {
                     form
                 }
             }
+            .whitePage()
             .navigationTitle("Enquiry")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -134,6 +135,8 @@ struct EnquiryView: View {
                 .tint(Theme.accent)
         }
         .padding()
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(Theme.background)
     }
 
     private func send() async {

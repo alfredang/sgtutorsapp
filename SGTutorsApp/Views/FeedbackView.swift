@@ -50,6 +50,7 @@ struct FeedbackView: View {
                     }
                 }
             }
+            .whitePage()
             .navigationTitle("Feedback")
         }
     }

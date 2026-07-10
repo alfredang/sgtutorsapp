@@ -120,6 +120,7 @@ struct TutorsHomeView: View {
                             NavigationLink(value: tutor) {
                                 TutorRow(tutor: tutor)
                             }
+                            .listRowBackground(Theme.card)
                         }
                         if model.canLoadMore {
                             HStack {
@@ -137,6 +138,7 @@ struct TutorsHomeView: View {
                 }
             }
             .listStyle(.insetGrouped)
+            .whitePage()
             .navigationTitle("SG Tutors")
             .navigationDestination(for: PublicTutor.self) { tutor in
                 TutorDetailView(tutorId: tutor.id, placeholder: tutor)
@@ -214,7 +216,7 @@ private struct FilterMenu<Content: View>: View {
             .font(.subheadline.weight(.medium))
             .padding(.horizontal, 12)
             .padding(.vertical, 8)
-            .background(isActive ? Theme.accent.opacity(0.15) : Color(.tertiarySystemFill),
+            .background(isActive ? Theme.accent.opacity(0.15) : Theme.chip,
                         in: Capsule())
             .foregroundStyle(isActive ? Theme.accent : .primary)
         }
@@ -286,7 +288,7 @@ struct FeaturedTutorCard: View {
         }
         .padding(12)
         .frame(width: 150, alignment: .leading)
-        .background(Theme.card, in: RoundedRectangle(cornerRadius: 14))
+        .cardSurface()
     }
 }
 

@@ -157,7 +157,7 @@ struct TutorDetailView: View {
         }
         .frame(maxWidth: .infinity)
         .padding(.vertical, 12)
-        .background(Theme.card, in: RoundedRectangle(cornerRadius: 14))
+        .cardSurface()
     }
 
     private func tagsCard(title: String, icon: String, tags: [String]) -> some View {
@@ -238,7 +238,7 @@ struct TutorDetailView: View {
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding()
-        .background(Theme.card, in: RoundedRectangle(cornerRadius: 14))
+        .cardSurface()
     }
 }
 

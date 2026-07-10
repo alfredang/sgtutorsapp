@@ -56,6 +56,7 @@ struct AboutView: View {
                     }
                 }
             }
+            .whitePage()
             .navigationTitle("About")
         }
     }

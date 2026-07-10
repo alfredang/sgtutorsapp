@@ -15,13 +15,14 @@ The native **SwiftUI** iPhone app for [**SG Tutors**](https://sgtutors.tertiaryi
 
 ## Screenshots
 
-| Tutors | Tutor Profile | Enquiry | Feedback | About |
-|:---:|:---:|:---:|:---:|:---:|
-| ![Tutors](screenshots/sgt-01-tutors.png) | ![Profile](screenshots/sgt-02-profile.png) | ![Enquiry](screenshots/sgt-03-enquiry.png) | ![Feedback](screenshots/sgt-04-feedback.png) | ![About](screenshots/sgt-05-about.png) |
+| Tutors | Featured | Tutor Profile | Enquiry | Feedback | About |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| ![Tutors](screenshots/sgt-01-tutors.png) | ![Featured](screenshots/sgt-02-featured.png) | ![Profile](screenshots/sgt-03-profile.png) | ![Enquiry](screenshots/sgt-04-enquiry.png) | ![Feedback](screenshots/sgt-05-feedback.png) | ![About](screenshots/sgt-06-about.png) |
 
 ## Features
 
 - **Tutor search** — full-text search plus Subject / Level / Region / Gender filters, served live from the API
+- **Featured tab** — a dedicated tab listing hand-picked, highly-rated tutors from `/tutors/featured`
 - **Tutor profiles** — ✓ Verified and ★ Featured badges, star ratings, qualifications, experience, students taught, and parent reviews
 - **Direct enquiry** — send your message to a tutor from the app; the tutor replies to you directly. No sign-in required
 - **Feedback via WhatsApp** — house-style Feedback tab that opens wa.me/6588666375
@@ -32,9 +33,9 @@ The native **SwiftUI** iPhone app for [**SG Tutors**](https://sgtutors.tertiaryi
 
 | Area | Choice |
 |------|--------|
-| UI | SwiftUI (iOS 17+), `TabView` (Tutors · Feedback · About), portrait iPhone |
+| UI | SwiftUI (iOS 17+), `TabView` (Tutors · Featured · Feedback · About), portrait iPhone |
 | Networking | `async`/`await` `URLSession`, `Codable`, typed `APIError` |
-| Theming | `Theme` enum — single source of colour truth (indigo `#4f46e5`, mirrors the web palette) |
+| Theming | `Theme` enum — single source of colour truth; fixed **white theme** (indigo `#4f46e5` accent, hairline-bordered cards, `UIUserInterfaceStyle: Light`) |
 | Project gen | [XcodeGen](https://github.com/yonaskolb/XcodeGen) (`project.yml`) |
 | Backend | SG Tutors REST API — `https://sgtutors.tertiaryinfotech.com/api` |
 | Privacy | No tracking, no analytics; enquiry details used solely for app functionality (`PrivacyInfo.xcprivacy`) |
@@ -44,13 +45,14 @@ The native **SwiftUI** iPhone app for [**SG Tutors**](https://sgtutors.tertiaryi
 ```
 SGTutorsApp/
 ├── SGTutorsApp.swift    # @main entry
-├── Theme.swift          # colour tokens (indigo brand palette)
+├── Theme.swift          # white theme tokens + cardSurface/whitePage modifiers
 ├── APIClient.swift      # async client — read-only endpoints + enquiry POST
 ├── Models.swift         # Codable models
 ├── PrivacyInfo.xcprivacy
 └── Views/
-    ├── MainTabView.swift      # 3 tabs
+    ├── MainTabView.swift      # 4 tabs
     ├── TutorsHomeView.swift   # search + filters + results
+    ├── FeaturedView.swift     # featured tutors tab
     ├── TutorDetailView.swift  # profile, badges, reviews
     ├── EnquiryView.swift      # enquiry form
     ├── FeedbackView.swift     # WhatsApp feedback (house style)
@@ -71,7 +73,7 @@ Or open `SGTutors.xcodeproj` in Xcode and hit Run. The app reads live data from 
 ## Release
 
 - **Live on the App Store** — [apps.apple.com/sg/app/tertiary-sgtutors/id6787160558](https://apps.apple.com/sg/app/tertiary-sgtutors/id6787160558) (Singapore storefront)
-- Bundle ID `com.alfredang.sgtutors` · Team `GU9WTSTX9M` · iPhone-only, iOS 17+
+- Current version **1.0.1** (build 2) · Bundle ID `com.alfredang.sgtutors` · Team `GU9WTSTX9M` · iPhone-only, iOS 17+
 - Archive/export uses manual signing ("Apple Distribution" + "SGTutors App Store Local" profile, see `ExportOptions.plist`)
 - App Store Connect automation in [scripts/](scripts/) (JWT minting, metadata, submission)
 
