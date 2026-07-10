@@ -3,11 +3,11 @@
 [![Swift](https://img.shields.io/badge/Swift-6.0-F05138?style=flat-square&logo=swift&logoColor=white)](https://swift.org)
 [![SwiftUI](https://img.shields.io/badge/SwiftUI-iOS%2017+-0A84FF?style=flat-square&logo=swift&logoColor=white)](https://developer.apple.com/xcode/swiftui/)
 [![Platform](https://img.shields.io/badge/Platform-iPhone-lightgrey?style=flat-square&logo=apple)](https://www.apple.com/iphone/)
-[![App Store](https://img.shields.io/badge/App%20Store-Download-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/app/tertiary-sgtutors/id6787160558)
+[![App Store](https://img.shields.io/badge/App%20Store-Download-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/sg/app/tertiary-sgtutors/id6787160558)
 
 The native **SwiftUI** iPhone app for [**SG Tutors**](https://sgtutors.tertiaryinfotech.com) — Singapore's home-tutor directory. Search verified tutors by subject, level, region and gender, read parent reviews, and send an enquiry straight to a tutor — **no account, no login, no tracking**.
 
-<a href="https://apps.apple.com/app/tertiary-sgtutors/id6787160558">
+<a href="https://apps.apple.com/sg/app/tertiary-sgtutors/id6787160558">
   <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="52">
 </a>
 
@@ -64,7 +64,7 @@ Or open `SGTutors.xcodeproj` in Xcode and hit Run. The app reads live data from 
 
 ## Release
 
-- **Live on the App Store** — [apps.apple.com/app/tertiary-sgtutors/id6787160558](https://apps.apple.com/app/tertiary-sgtutors/id6787160558)
+- **Live on the App Store** — [apps.apple.com/sg/app/tertiary-sgtutors/id6787160558](https://apps.apple.com/sg/app/tertiary-sgtutors/id6787160558) (Singapore storefront)
 - Bundle ID `com.alfredang.sgtutors` · Team `GU9WTSTX9M` · iPhone-only, iOS 17+
 - Archive/export uses manual signing ("Apple Distribution" + "SGTutors App Store Local" profile, see `ExportOptions.plist`)
 - App Store Connect automation in [scripts/](scripts/) (JWT minting, metadata, submission)
