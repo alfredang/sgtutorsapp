@@ -13,6 +13,12 @@ The native **SwiftUI** iPhone app for [**SG Tutors**](https://sgtutors.tertiaryi
 
 > Companion to the [SG Tutors web platform](https://github.com/alfredang/sgtutors) and the [Android app](https://github.com/alfredang/sgtutorsapp_android). The app reads live data from the production REST API — no mock data, no local backend.
 
+## Screenshots
+
+| Tutors | Tutor Profile | Enquiry | Feedback | About |
+|:---:|:---:|:---:|:---:|:---:|
+| ![Tutors](screenshots/sgt-01-tutors.png) | ![Profile](screenshots/sgt-02-profile.png) | ![Enquiry](screenshots/sgt-03-enquiry.png) | ![Feedback](screenshots/sgt-04-feedback.png) | ![About](screenshots/sgt-05-about.png) |
+
 ## Features
 
 - **Tutor search** — full-text search plus Subject / Level / Region / Gender filters, served live from the API
