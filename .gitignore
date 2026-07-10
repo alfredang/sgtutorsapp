@@ -1,0 +1,34 @@
+# Secrets — App Store Connect API keys, signing material, login credentials
+.env
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+*.key
+
+# Local agent config (contains org signing identifiers)
+.claude/
+.playwright-mcp/
+
+# Xcode / build output
+build-sim/
+build/
+DerivedData/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# XcodeGen output — regenerate with `xcodegen generate`
+SGTutors.xcodeproj/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Local scratch artifacts
+version-page.md
+testers-check.png
